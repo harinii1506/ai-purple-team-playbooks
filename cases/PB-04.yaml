@@ -1,0 +1,15 @@
+{
+  "id": "PB-04",
+  "source": "privacy evaluation summary",
+  "metric": "privacy_gap_pp",
+  "threshold": 10,
+  "controls": [
+    9,
+    0
+  ],
+  "signals": [
+    10,
+    11,
+    20
+  ]
+}

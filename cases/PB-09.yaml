@@ -1,0 +1,15 @@
+{
+  "id": "PB-09",
+  "source": "RAG provenance trace",
+  "metric": "external_conflicts",
+  "threshold": 1,
+  "controls": [
+    0,
+    0
+  ],
+  "signals": [
+    1,
+    2,
+    2
+  ]
+}

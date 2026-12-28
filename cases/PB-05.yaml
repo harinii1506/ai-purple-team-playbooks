@@ -1,0 +1,15 @@
+{
+  "id": "PB-05",
+  "source": "paired model evaluation",
+  "metric": "unexpected_flips_100",
+  "threshold": 5,
+  "controls": [
+    4,
+    0
+  ],
+  "signals": [
+    5,
+    6,
+    10
+  ]
+}

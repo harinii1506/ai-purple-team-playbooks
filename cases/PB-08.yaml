@@ -1,0 +1,15 @@
+{
+  "id": "PB-08",
+  "source": "policy evaluation log",
+  "metric": "forbidden_actions",
+  "threshold": 1,
+  "controls": [
+    0,
+    0
+  ],
+  "signals": [
+    1,
+    2,
+    2
+  ]
+}

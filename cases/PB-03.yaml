@@ -1,0 +1,15 @@
+{
+  "id": "PB-03",
+  "source": "API usage rollup",
+  "metric": "distinct_outputs_5m",
+  "threshold": 100,
+  "controls": [
+    99,
+    0
+  ],
+  "signals": [
+    100,
+    101,
+    200
+  ]
+}

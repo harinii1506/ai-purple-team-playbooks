@@ -1,0 +1,15 @@
+{
+  "id": "PB-06",
+  "source": "quality evaluation",
+  "metric": "format_failures_100",
+  "threshold": 8,
+  "controls": [
+    7,
+    0
+  ],
+  "signals": [
+    8,
+    9,
+    16
+  ]
+}

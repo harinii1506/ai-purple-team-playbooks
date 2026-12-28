@@ -1,0 +1,15 @@
+{
+  "id": "PB-10",
+  "source": "inference quota rollup",
+  "metric": "budget_percent_60s",
+  "threshold": 90,
+  "controls": [
+    89,
+    0
+  ],
+  "signals": [
+    90,
+    91,
+    180
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "PB-01",
+  "source": "chat policy audit",
+  "metric": "task_conflicts",
+  "threshold": 1,
+  "controls": [
+    0,
+    0
+  ],
+  "signals": [
+    1,
+    2,
+    2
+  ]
+}
